@@ -106,7 +106,6 @@ Your sdcard is ready !
 <p>With the new image only 200MB of RAM is used, which leaves you with 3.8 GB for your projects !</p>
 <p><img src="/images/create-your-own-image-for-jetson-nano-board/jetson-htop.png"  class="img-fluid"></p></p>
 <div class="d-flex justify-conent-start border-top mt-5 py-5">
-   <img src="https://pythops.com/theme/images/me.jpeg" style="width:100px;">
    <div class="d-flex flex-column justify-content-around">
    <a href="https://twitter.com/pythops" class="mx-3 text-decoration-none" target="_blank">
      <i class="icon fab fa-twitter" style="color: #828282; font-size: 1em"></i>
