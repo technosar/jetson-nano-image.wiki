@@ -3,66 +3,6 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <link rel="shortcut icon" href="https://pythops.com/theme/images/favicon.ico">
-
-    <meta name="copyright" content="Copyright (c) 2019-2021 pythops">
-    <meta name="author" content="Badr BADRI">
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <meta name="p:domain_verify" content="a63431615dd5497151d6de4e4d1afbff">
-
-    <title>Create your own image for jetson nano board</title>
-
-    <meta property="og:title" content="Create your own image for jetson nano board">
-    <meta property="og:description" content="Learn how to create your own ubuntu based image for jetson nano from scratch.">
-    <meta property="og:image" content="https://pythops.com/images/create-your-own-image-for-jetson-nano-board/jetson-ubuntu.png">
-    <meta name="image" property="og:image" content="https://pythops.com/images/create-your-own-image-for-jetson-nano-board/jetson-ubuntu.png">
-    <meta property="og:url" content="https://pythops.com/">
-    <meta name="description" content="Learn how to create your own ubuntu based image for jetson nano from scratch.">
-
-    <meta name="twitter:title" content="Create your own image for jetson nano board">
-    <meta name="twitter:description" content="Learn how to create your own ubuntu based image for jetson nano from scratch.">
-    <meta name="twitter:image" content="https://pythops.com/images/create-your-own-image-for-jetson-nano-board/jetson-ubuntu.png">
-
-    <meta property="og:site_name" content="pythops">
-    <meta property="og:type" content="article">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:site" content="@pythops">
-    <meta name="twitter:creator" content="@pythops">
-
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css?family=Gruppo" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Roboto&display=swap" rel="stylesheet">
-
-    <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js" integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf" crossorigin="anonymous"></script>
-
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" integrity="sha512-+4zCK9k+qNFUR5X+cKL9EIR+ZOhtIloNl9GIKS57V1MyNsYpYcUrUeQc9vNfzsWfV28IaLL3i96P9sdNyeRssA==" crossorigin="anonymous">
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="https://pythops.com/theme/css/main.css">
-
-    <!-- Highlight.js -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@10.5.0/build/styles/solarized-dark.min.css">
-    <script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@10.5.0/build/highlight.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@10.5.0/build/languages/yaml.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@10.5.0/build/languages/python.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@10.5.0/build/languages/bash.min.js"></script>
-    <script>
-      hljs.initHighlightingOnLoad();
-    </script>
-
-  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-152886622-1"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'UA-152886622-1');
-  </script>
   </head>
 
   <body class="d-flex flex-column" style="background-color: #f6f6f6; font-family: 'Roboto', sans-serif">
