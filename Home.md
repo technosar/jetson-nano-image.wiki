@@ -40,7 +40,6 @@ First, we define the location where we want to build it. This is done by definin
 ROOTFS_DIR: ~/jetson-rootfs
 Installing the dependencies...  <span class="o">[</span>OK<span class="o">]</span>
 Creating rootfs directory...    <span class="o">[</span>OK<span class="o">]</span>
-Downloading the base image...   <span class="o">[</span>OK<span class="o">]</span>
 Run debootstrap first stage...  <span class="o">[</span>OK<span class="o">]</span>
 Run debootstrap second stage... <span class="o">[</span>OK<span class="o">]</span>
 Success!
