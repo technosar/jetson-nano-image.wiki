@@ -10,36 +10,6 @@
   <h1 class="display-2 py-5" style="color: #ffdd53; font-family: 'Gruppo', cursive">PythOps</h1>
   <a href="/index.html" class="stretched-link hidden"></a>
 </div>
-
-<div style="background-color: #3573a7">
-  <div class="container">
-    <nav class="navbar navbar-expand-lg navbar-dark">
-      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-
-      <div class="collapse navbar-collapse justify-content-between" id="navbarSupportedContent">
-        <ul class="navbar-nav">
-          <li class="nav-item">
-	    <a class="nav-link text-light" href="/index.html"> Home </a>
-          </li>
-          <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle text-light" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> Topics </a>
-            <div class="dropdown-menu border-dark rounded-0 mt-2" aria-labelledby="navbarDropdown" style="background-color: #1e415e; padding: 0rem">
-              <a class="dropdown-item text-light" href="https://pythops.com/tag/machine-learning.html">Machine Learning</a>
-              <a class="dropdown-item text-light" href="https://pythops.com/tag/devops.html">DevOps</a>
-              <a class="dropdown-item text-light" href="https://pythops.com/tag/python.html">Python</a>
-              <a class="dropdown-item text-light" href="https://pythops.com/tag/linux.html">Linux</a>
-            </div>
-          </li>
-        </ul>
-        <span class="nav-item align-self-lg-end my-auto">
-	  <a class="nav-link text-light px-0" href="https://pythops.com/about.html" style="margin-bottom: 0rem"> About Me </a>
-        </span>
-      </div>
-    </nav>
-  </div>
-</div>
   <div class="container my-5">
     <div class="col-sm-10 mx-auto">
       <h1 class="text-center display-4 mb-5">Create your own image for jetson nano board</h1>
